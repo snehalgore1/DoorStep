@@ -4,6 +4,10 @@
 
 Doorstep helps trusted community organizations get accessible transport and recovery help to residents who can't easily leave home during a disaster. It also shows, honestly, which requests have been accepted, picked up, delivered or are still unresolved.
 
+![DoorStep at a glance: people only talk to ASI:One; eight Fetch.ai agents (Developer A) hand every decision about zones, eligibility, consent and status to the FastAPI backend's tested rules (Developer B), with data in two MongoDB databases](docs/images/architecture.webp)
+
+*People only ever talk to ASI:One. The agents (orange) hand every decision about zones, eligibility, consent and status to the backend's tested rules (green); all data lives in two MongoDB databases. Text version below in [Architecture](#architecture).*
+
 ## How it works
 
 **Before a disaster**
