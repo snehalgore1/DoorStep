@@ -38,7 +38,7 @@ ASI:One  ──►  Doorstep agent (Chat Protocol, ASI:One API tool calling, Lan
 Calamity    Volunteer       Matching       Post-Calamity   News     Route      Escalation
 Checker     Network                                               (HERE)     Simulator
    └────────────┴──────────────┴──────┬────────┴──────────┴────────┴───────────────┘
-                                      │ HTTP (contract v2.1, docs/interface-contract.md)
+                                      │ HTTP (contract v2.2, docs/interface-contract.md)
                          Doorstep backend (FastAPI)
               deterministic rules: zones · consent · matching · states · routes
                        │                                │
@@ -56,7 +56,7 @@ Checker     Network                                               (HERE)     Sim
 | `src/doorstep/models/`, `services/`, `api/`, `demo/` | B | backend, rules, MongoDB, synthetic data |
 | `tests/integration/` / `tests/unit/` | A / B | agent tests / backend tests |
 | `docs/DOORSTEP_V2_TEAM_PLAN.md` | both | the shared plan (revision 3) |
-| `docs/interface-contract.md` | B | the HTTP contract (v2.1) |
+| `docs/interface-contract.md` | B | the HTTP contract (v2.2) |
 
 ## Setup
 
@@ -126,7 +126,7 @@ Agents: see `docs/dev-a-notes.md` (agent seeds, Agentverse mailboxes, `scripts/r
 ## Docs
 
 - [Team plan (rev 3)](docs/DOORSTEP_V2_TEAM_PLAN.md)
-- [Interface contract v2.1](docs/interface-contract.md)
+- [Interface contract v2.2](docs/interface-contract.md)
 - [Backend handoff notes](docs/dev-b-notes.md)
 - [Backend decisions](docs/decisions.md)
 - [Deploy on Render + Atlas](docs/deploy-render.md)
